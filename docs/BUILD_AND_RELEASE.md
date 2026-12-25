@@ -123,7 +123,7 @@ download velkých streamů není implementovaný.
 V `.github/workflows/ci.yml` jsou testy a release build CLI na macOS arm64,
 macOS Intel, Linuxu a Windows. Desktop se testuje a sestavuje na obou typech
 Maců; jiné desktopové platformy se nesestavují. Artefakty jsou tar archivy, aby se zachovala
-práva spustitelných souborů; obsahují také původní `LICENSE` s copyrightem.
+práva spustitelných souborů; obsahují také `LICENSE` s MIT pro původní kód a MITNC-1.0 pro vlastní úpravy Radovana Kepáka.
 Při ruční distribuci aplikace nebo CLI přibal stejný licenční soubor.
 Běžná CI nic nepublikuje a nemá distribuční tajné údaje. Spouští se při
 pushi do `main`/`codex/**`, při pull requestu a ručně. Agregovaný check

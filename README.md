@@ -132,6 +132,8 @@ Collections retain the YAML format, extended with optional Postman metadata.
 ## Origin and license
 
 This fork is based on [ApiArk](https://github.com/berbicanes/apiark), commit
-`46ba45acdc921bcf828c61190d8143e73525fd40`. The MIT license and original
-copyright notices are preserved in [LICENSE](LICENSE). Include this license
-file when distributing the desktop application or CLI.
+`46ba45acdc921bcf828c61190d8143e73525fd40`. The upstream code remains under
+MIT, including code moved between crates. MITNC-1.0 covers original changes
+controlled by Radovan Kepák and excludes Anthropic. Distribute the complete
+[LICENSE](LICENSE) file with the desktop application or CLI to preserve both
+licenses and the original copyright notices.
